@@ -1,0 +1,99 @@
+{
+  "snapshot_date": "2026-12-16",
+  "total_active_vendors": 50,
+  "total_unique_verified_primary_urls": 533,
+  "hq_country": {
+    "United States": 37,
+    "Sweden": 3,
+    "Germany": 3,
+    "Australia": 2,
+    "France": 2,
+    "Canada": 1,
+    "Singapore": 1,
+    "United Kingdom": 1
+  },
+  "category": {
+    "Foundation AI Assistant": 6,
+    "Agent Platform & RPA": 6,
+    "AI Workflow Automation": 5,
+    "Workplace, Voice & European AI": 5,
+    "Autonomous & Browser Agent": 5,
+    "Sales, Support & Legal AI Agent": 5,
+    "Enterprise AI Workspace": 5,
+    "Meeting, Email & Calendar AI": 5,
+    "Desktop & Computer-Use Agent": 4,
+    "Developer & Coding AI Agent": 4
+  },
+  "soc2_type2": {
+    "Yes": 49,
+    "Not publicly disclosed": 1
+  },
+  "iso27001": {
+    "Yes": 31,
+    "Not publicly disclosed": 16,
+    "In Progress": 2,
+    "No": 1
+  },
+  "hipaa_baa_available": {
+    "Enterprise-only": 21,
+    "Not publicly disclosed": 17,
+    "Yes": 7,
+    "No": 5
+  },
+  "gdpr_dpa_self_serve": {
+    "Yes (All plans)": 30,
+    "Enterprise-only": 10,
+    "Upon request": 7,
+    "Not publicly disclosed": 3
+  },
+  "public_subprocessor_list": {
+    "Yes": 44,
+    "Not publicly disclosed": 3,
+    "No (Gated/NDA)": 3
+  },
+  "subprocessor_stats": {
+    "vendors_with_public_count": 44,
+    "min": 2,
+    "median": 22.0,
+    "mean": 23.3,
+    "max": 52,
+    "over_20_count": 23,
+    "over_30_count": 11
+  },
+  "trains_on_data_default_free_or_starter": {
+    "No (Never trains)": 22,
+    "Yes (Opt-out available)": 16,
+    "Yes (No opt-out)": 8,
+    "No free/starter plan": 4
+  },
+  "trains_on_data_default_paid_business": {
+    "No": 38,
+    "Yes (Opt-out available)": 10,
+    "Not publicly disclosed": 2
+  },
+  "zero_data_retention_available": {
+    "Yes (All plans)": 18,
+    "Not publicly disclosed": 16,
+    "Enterprise-only": 11,
+    "No": 3,
+    "API-only": 2
+  },
+  "eu_data_residency": {
+    "Yes (Optional / Enterprise)": 26,
+    "No (US-only)": 14,
+    "Yes (Default)": 7,
+    "Not publicly disclosed": 3
+  },
+  "desktop_os_support": {
+    "Mac & Windows": 27,
+    "Web / Cloud only": 17,
+    "Mobile + Web": 4,
+    "Mac only": 1,
+    "Windows only": 1
+  },
+  "screen_or_computer_access": {
+    "Connected apps / APIs only": 22,
+    "Yes (Desktop / Screen)": 21,
+    "Browser only": 7
+  }
+}
