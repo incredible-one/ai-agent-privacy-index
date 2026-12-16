@@ -1,0 +1,73 @@
+{
+  "snapshot_date": "2026-12-16",
+  "total_active_vendors": 150,
+  "unique_verified_urls": 1065,
+  "soc2_type2": {
+    "Yes": 144,
+    "Not publicly disclosed": 5,
+    "In Progress": 1
+  },
+  "iso27001": {
+    "Not publicly disclosed": 57,
+    "Yes": 85,
+    "No": 6,
+    "In Progress": 2
+  },
+  "hipaa_baa_available": {
+    "Not publicly disclosed": 41,
+    "No": 26,
+    "Enterprise-only": 66,
+    "Yes": 17
+  },
+  "gdpr_dpa_self_serve": {
+    "Upon request": 35,
+    "Yes (All plans)": 91,
+    "Not publicly disclosed": 8,
+    "Enterprise-only": 16
+  },
+  "public_subprocessor_list": {
+    "No (Gated/NDA)": 17,
+    "Yes": 127,
+    "Not publicly disclosed": 6
+  },
+  "subprocessor_count_stats": {
+    "n_counted": 110,
+    "min": 2,
+    "median": 21.5,
+    "mean": 23.1,
+    "max": 101,
+    "over_30": 25
+  },
+  "trains_on_data_default_free_or_starter": {
+    "No free/starter plan": 24,
+    "No (Never trains)": 63,
+    "Yes (Opt-out available)": 40,
+    "Yes (No opt-out)": 18,
+    "Not publicly disclosed": 5
+  },
+  "trains_on_data_default_paid_business": {
+    "No": 110,
+    "Not publicly disclosed": 10,
+    "Yes (No opt-out)": 6,
+    "Yes (Opt-out available)": 24
+  },
+  "zero_data_retention_available": {
+    "Not publicly disclosed": 63,
+    "Yes (All plans)": 49,
+    "Enterprise-only": 27,
+    "No": 8,
+    "API-only": 3
+  },
+  "eu_data_residency": {
+    "Not publicly disclosed": 12,
+    "No (US-only)": 46,
+    "Yes (Default)": 11,
+    "Yes (Optional / Enterprise)": 81
+  },
+  "starter_to_paid_transition": {
+    "starter_trains_total": 58,
+    "switches_to_no_on_paid": 26,
+    "still_trains_on_paid": 30,
+    "undisclosed_on_paid": 2
+  }
+}
